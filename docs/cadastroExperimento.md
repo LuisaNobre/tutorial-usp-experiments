@@ -111,3 +111,7 @@ Esse procedimento será mostrado em um tutorial específico.
   <source src="../videos/cadastroExperimento.mp4" type="video/mp4">
   Seu navegador não suporta a exibição deste vídeo.
 </video>
+
+## Próximo passo
+
+Com o experimento cadastrado, você já pode [cadastrar um novo tratamento](cadastroTratamentos.md).

@@ -38,3 +38,5 @@ Depois de salvar, a linha volta a ficar em **verde**.
   <source src="../videos/atualizarDados.mp4" type="video/mp4">
   Seu navegador não suporta a exibição deste vídeo.
 </video>
+
+Se a correção for em um tratamento do experimento, consulte [Atualizar dados do tratamento](AlteracaoCadastroTratamento.md).

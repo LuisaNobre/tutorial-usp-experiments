@@ -18,6 +18,7 @@ Aqui você encontra orientações para:
 - cadastrar novos experimentos;
 - complementar listas e características usadas no preenchimento;
 - atualizar informações de experimentos já cadastrados;
+- cadastrar e atualizar tratamentos de um experimento;
 - exportar resultados para consulta e análise.
 
 ## Sequência recomendada
@@ -28,7 +29,9 @@ Se esta for sua primeira vez no sistema, a ordem mais indicada é:
 2. [Cadastro de um novo experimento](cadastroExperimento.md)
 3. [Complementar características](caracExperimentos.md)
 4. [Atualizar dados do experimento](AlteracaoCadastroExperimento.md)
-5. [Exportar resultados](exportTable.md)
+5. [Cadastro de um novo tratamento](cadastroTratamentos.md)
+6. [Atualizar dados do tratamento](AlteracaoCadastroTratamento.md)
+7. [Exportar resultados](exportTable.md)
 
 ## Tutoriais
 
@@ -55,6 +58,18 @@ Se esta for sua primeira vez no sistema, a ordem mais indicada é:
     <span class="tutorial-card__kicker">Edição</span>
     <strong class="tutorial-card__title">Atualizar dados do experimento</strong>
     <span class="tutorial-card__text">Orientações para revisar e alterar informações de experimentos já cadastrados no sistema.</span>
+  </a>
+
+  <a class="tutorial-card" href="cadastroTratamentos/">
+    <span class="tutorial-card__kicker">Cadastro</span>
+    <strong class="tutorial-card__title">Cadastro de um novo tratamento</strong>
+    <span class="tutorial-card__text">Cadastre as variáveis e os tratamentos do experimento e associe cada unidade amostral ao seu tratamento.</span>
+  </a>
+
+  <a class="tutorial-card" href="AlteracaoCadastroTratamento/">
+    <span class="tutorial-card__kicker">Edição</span>
+    <strong class="tutorial-card__title">Atualizar dados do tratamento</strong>
+    <span class="tutorial-card__text">Localize o tratamento, identifique a linha da variável que deseja corrigir e salve a alteração.</span>
   </a>
 
   <a class="tutorial-card" href="exportTable/">
